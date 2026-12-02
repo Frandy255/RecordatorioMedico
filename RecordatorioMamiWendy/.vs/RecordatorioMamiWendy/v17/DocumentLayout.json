@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\frand\\Desktop\\LogisticaCode\\ScriptDuarte\\RecordatorioMamiWendy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|c:\\users\\frand\\desktop\\logisticacode\\scriptduarte\\recordatoriomamiwendy\\recordatoriomamiwendy\\controllers\\medicamentocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|solutionrelative:recordatoriomamiwendy\\controllers\\medicamentocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|c:\\users\\frand\\desktop\\logisticacode\\scriptduarte\\recordatoriomamiwendy\\recordatoriomamiwendy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|solutionrelative:recordatoriomamiwendy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|c:\\users\\frand\\desktop\\logisticacode\\scriptduarte\\recordatoriomamiwendy\\recordatoriomamiwendy\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|solutionrelative:recordatoriomamiwendy\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|c:\\users\\frand\\desktop\\logisticacode\\scriptduarte\\recordatoriomamiwendy\\recordatoriomamiwendy\\controllers\\testdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|solutionrelative:recordatoriomamiwendy\\controllers\\testdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|c:\\users\\frand\\desktop\\logisticacode\\scriptduarte\\recordatoriomamiwendy\\recordatoriomamiwendy\\services\\medicamentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|solutionrelative:recordatoriomamiwendy\\services\\medicamentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|c:\\users\\frand\\desktop\\logisticacode\\scriptduarte\\recordatoriomamiwendy\\recordatoriomamiwendy\\dtos\\medicamento\\registrarmedicamentodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|solutionrelative:recordatoriomamiwendy\\dtos\\medicamento\\registrarmedicamentodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|c:\\users\\frand\\desktop\\logisticacode\\scriptduarte\\recordatoriomamiwendy\\recordatoriomamiwendy\\models\\medicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|solutionrelative:recordatoriomamiwendy\\models\\medicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 386,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TestDb.cs",
+              "DocumentMoniker": "C:\\Users\\frand\\Desktop\\LogisticaCode\\ScriptDuarte\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Controllers\\TestDb.cs",
+              "RelativeDocumentMoniker": "RecordatorioMamiWendy\\Controllers\\TestDb.cs",
+              "ToolTip": "C:\\Users\\frand\\Desktop\\LogisticaCode\\ScriptDuarte\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Controllers\\TestDb.cs",
+              "RelativeToolTip": "RecordatorioMamiWendy\\Controllers\\TestDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T22:43:51.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "C:\\Users\\frand\\Desktop\\LogisticaCode\\ScriptDuarte\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "RecordatorioMamiWendy\\Controllers\\TestController.cs",
+              "ToolTip": "C:\\Users\\frand\\Desktop\\LogisticaCode\\ScriptDuarte\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Controllers\\TestController.cs",
+              "RelativeToolTip": "RecordatorioMamiWendy\\Controllers\\TestController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T22:43:30.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "medicamentoService.cs",
+              "DocumentMoniker": "C:\\Users\\frand\\Desktop\\LogisticaCode\\ScriptDuarte\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Services\\medicamentoService.cs",
+              "RelativeDocumentMoniker": "RecordatorioMamiWendy\\Services\\medicamentoService.cs",
+              "ToolTip": "C:\\Users\\frand\\Desktop\\LogisticaCode\\ScriptDuarte\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Services\\medicamentoService.cs",
+              "RelativeToolTip": "RecordatorioMamiWendy\\Services\\medicamentoService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T22:29:17.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MedicamentoController.cs",
+              "DocumentMoniker": "C:\\Users\\frand\\Desktop\\LogisticaCode\\ScriptDuarte\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Controllers\\MedicamentoController.cs",
+              "RelativeDocumentMoniker": "RecordatorioMamiWendy\\Controllers\\MedicamentoController.cs",
+              "ToolTip": "C:\\Users\\frand\\Desktop\\LogisticaCode\\ScriptDuarte\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Controllers\\MedicamentoController.cs",
+              "RelativeToolTip": "RecordatorioMamiWendy\\Controllers\\MedicamentoController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wB0AAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T02:58:10.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\frand\\Desktop\\LogisticaCode\\ScriptDuarte\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Program.cs",
+              "RelativeDocumentMoniker": "RecordatorioMamiWendy\\Program.cs",
+              "ToolTip": "C:\\Users\\frand\\Desktop\\LogisticaCode\\ScriptDuarte\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Program.cs",
+              "RelativeToolTip": "RecordatorioMamiWendy\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T02:18:39.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Medicamento.cs",
+              "DocumentMoniker": "C:\\Users\\frand\\Desktop\\LogisticaCode\\ScriptDuarte\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Models\\Medicamento.cs",
+              "RelativeDocumentMoniker": "RecordatorioMamiWendy\\Models\\Medicamento.cs",
+              "ToolTip": "C:\\Users\\frand\\Desktop\\LogisticaCode\\ScriptDuarte\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Models\\Medicamento.cs",
+              "RelativeToolTip": "RecordatorioMamiWendy\\Models\\Medicamento.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA5wBMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T02:01:03.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegistrarMedicamentoDtos.cs",
+              "DocumentMoniker": "C:\\Users\\frand\\Desktop\\LogisticaCode\\ScriptDuarte\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Dtos\\Medicamento\\RegistrarMedicamentoDtos.cs",
+              "RelativeDocumentMoniker": "RecordatorioMamiWendy\\Dtos\\Medicamento\\RegistrarMedicamentoDtos.cs",
+              "ToolTip": "C:\\Users\\frand\\Desktop\\LogisticaCode\\ScriptDuarte\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Dtos\\Medicamento\\RegistrarMedicamentoDtos.cs",
+              "RelativeToolTip": "RecordatorioMamiWendy\\Dtos\\Medicamento\\RegistrarMedicamentoDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T02:00:48.702Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

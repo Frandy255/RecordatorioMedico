@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "RecordatorioMamiWendy.Controllers.MedicamentoController",
+    "Method": "RegistrarMedicamento",
+    "RelativePath": "Api/Medicamento",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "RegMedDtos",
+        "Type": "RecordatorioMamiWendy.Dtos.Medicamento.RegistrarMedicamentoDtos",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RecordatorioMamiWendy.Controllers.TestController",
+    "Method": "Get",
+    "RelativePath": "api/Test",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
