@@ -1,4 +1,8 @@
-﻿using RecordatorioMamiWendy.Data;
+﻿using Microsoft.AspNetCore.Http.HttpResults;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using RecordatorioMamiWendy.Data;
+using RecordatorioMamiWendy.Dtos.Medicamento;
 using RecordatorioMamiWendy.Interface;
 using RecordatorioMamiWendy.Models;
 
@@ -29,6 +33,21 @@ namespace RecordatorioMamiWendy.Services
             }
 
             return resultado;
+        }
+
+        public List<Medicamento> ObtenerMedicamentoTodos()
+        {
+            try
+            {
+                var medicamento =  dbContext.Medicamentos.ToList();
+                 
+                return medicamento;
+
+            }
+            catch (Exception ex)
+            {
+                throw new Exception(ex.ToString());
+            }
         }
     }
 }
