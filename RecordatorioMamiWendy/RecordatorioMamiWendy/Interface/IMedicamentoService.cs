@@ -6,7 +6,7 @@ namespace RecordatorioMamiWendy.Interface
     {
         Task<bool> RegistrarMedicamento(Medicamento medicamento);
         //Task<Medicamento?> ObtenerMedicamentoUnico(int id);
-        List<Medicamento> ObtenerMedicamentoTodos();
+       Task<List<Medicamento>> ObtenerMedicamentoTodos();
         //Task<bool> ActualizarMedicamento(int id, Medicamento medicamento);
         //Task<bool> EliminarMedicamento(int id);
         //Task<Medicamento> ObtenerMedicamentoNombre(string nombre);

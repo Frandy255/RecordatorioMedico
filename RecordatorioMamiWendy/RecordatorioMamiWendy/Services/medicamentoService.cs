@@ -35,11 +35,11 @@ namespace RecordatorioMamiWendy.Services
             return resultado;
         }
 
-        public List<Medicamento> ObtenerMedicamentoTodos()
+        public async Task<List<Medicamento>> ObtenerMedicamentoTodos()
         {
             try
             {
-                var medicamento =  dbContext.Medicamentos.ToList();
+                var medicamento = await dbContext.Medicamentos.ToListAsync();
                  
                 return medicamento;
 
