@@ -91,7 +91,7 @@ namespace RecordatorioMamiWendy.Data
                 .HasDefaultValue("Comentario omitido");
 
             modelBuilder.Entity<Medicamento>()
-                .Property(x => x.Estado)
+                .Property(x => x.EstadoMedicamento)
                 .HasDefaultValue(1);
 
         }

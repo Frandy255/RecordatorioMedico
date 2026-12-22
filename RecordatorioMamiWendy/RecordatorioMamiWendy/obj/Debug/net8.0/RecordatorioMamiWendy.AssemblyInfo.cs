@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RecordatorioMamiWendy")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8424423c0f9abd9bae3eb8c20bb6401ba0f0706c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6ceb526eb2d1104cb5cfafe15c6c0e337a0efa77")]
 [assembly: System.Reflection.AssemblyProductAttribute("RecordatorioMamiWendy")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RecordatorioMamiWendy")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

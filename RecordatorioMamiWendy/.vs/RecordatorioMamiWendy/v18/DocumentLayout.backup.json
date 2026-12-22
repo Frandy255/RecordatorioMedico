@@ -3,12 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Migrations\\20261221200616_Migracion-Secundaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RecordatorioMamiWendy\\Migrations\\20261221200616_Migracion-Secundaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Migrations\\20261222155932_actualizacion propiedad EstadoMedicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RecordatorioMamiWendy\\Migrations\\20261222155932_actualizacion propiedad EstadoMedicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|c:\\users\\lfeliz\\documents\\recursos fr\\code\\repositorios\\recordatoriomedico\\recordatoriomamiwendy\\recordatoriomamiwendy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|solutionrelative:recordatoriomamiwendy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|c:\\users\\lfeliz\\documents\\recursos fr\\code\\repositorios\\recordatoriomedico\\recordatoriomamiwendy\\recordatoriomamiwendy\\data\\recordatoriodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|solutionrelative:recordatoriomamiwendy\\data\\recordatoriodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|c:\\users\\lfeliz\\documents\\recursos fr\\code\\repositorios\\recordatoriomedico\\recordatoriomamiwendy\\recordatoriomamiwendy\\controllers\\medicamentocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|solutionrelative:recordatoriomamiwendy\\controllers\\medicamentocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|c:\\users\\lfeliz\\documents\\recursos fr\\code\\repositorios\\recordatoriomedico\\recordatoriomamiwendy\\recordatoriomamiwendy\\services\\medicamentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|solutionrelative:recordatoriomamiwendy\\services\\medicamentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|c:\\users\\lfeliz\\documents\\recursos fr\\code\\repositorios\\recordatoriomedico\\recordatoriomamiwendy\\recordatoriomamiwendy\\dtos\\medicamento\\obtenermedicamentodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|solutionrelative:recordatoriomamiwendy\\dtos\\medicamento\\obtenermedicamentodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|c:\\users\\lfeliz\\documents\\recursos fr\\code\\repositorios\\recordatoriomedico\\recordatoriomamiwendy\\recordatoriomamiwendy\\models\\medicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,6 +29,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|c:\\users\\lfeliz\\documents\\recursos fr\\code\\repositorios\\recordatoriomedico\\recordatoriomamiwendy\\recordatoriomamiwendy\\dtos\\medicamento\\registrarmedicamentodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|solutionrelative:recordatoriomamiwendy\\dtos\\medicamento\\registrarmedicamentodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|c:\\users\\lfeliz\\documents\\recursos fr\\code\\repositorios\\recordatoriomedico\\recordatoriomamiwendy\\recordatoriomamiwendy\\interface\\imedicamentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E46F1793-2767-4287-B8A8-C84869425192}|RecordatorioMamiWendy\\RecordatorioMamiWendy.csproj|solutionrelative:recordatoriomamiwendy\\interface\\imedicamentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -31,52 +47,106 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "20261221200616_Migracion-Secundaria.cs",
-              "DocumentMoniker": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Migrations\\20261221200616_Migracion-Secundaria.cs",
-              "RelativeDocumentMoniker": "RecordatorioMamiWendy\\Migrations\\20261221200616_Migracion-Secundaria.cs",
-              "ToolTip": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Migrations\\20261221200616_Migracion-Secundaria.cs",
-              "RelativeToolTip": "RecordatorioMamiWendy\\Migrations\\20261221200616_Migracion-Secundaria.cs",
+              "Title": "20261222155932_actualizacion propiedad EstadoMedicamento.cs",
+              "DocumentMoniker": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Migrations\\20261222155932_actualizacion propiedad EstadoMedicamento.cs",
+              "RelativeDocumentMoniker": "RecordatorioMamiWendy\\Migrations\\20261222155932_actualizacion propiedad EstadoMedicamento.cs",
+              "ToolTip": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Migrations\\20261222155932_actualizacion propiedad EstadoMedicamento.cs",
+              "RelativeToolTip": "RecordatorioMamiWendy\\Migrations\\20261222155932_actualizacion propiedad EstadoMedicamento.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-21T20:06:18.516Z",
+              "WhenOpened": "2026-12-22T15:59:33.302Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Program.cs",
-              "RelativeDocumentMoniker": "RecordatorioMamiWendy\\Program.cs",
-              "ToolTip": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Program.cs",
-              "RelativeToolTip": "RecordatorioMamiWendy\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAXAAAAAAAAAA==",
+              "Title": "RecordatorioDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Data\\RecordatorioDbContext.cs",
+              "RelativeDocumentMoniker": "RecordatorioMamiWendy\\Data\\RecordatorioDbContext.cs",
+              "ToolTip": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Data\\RecordatorioDbContext.cs",
+              "RelativeToolTip": "RecordatorioMamiWendy\\Data\\RecordatorioDbContext.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAAGcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T14:05:03.061Z",
+              "WhenOpened": "2026-12-22T15:57:22.77Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "Medicamento.cs",
               "DocumentMoniker": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Models\\Medicamento.cs",
               "RelativeDocumentMoniker": "RecordatorioMamiWendy\\Models\\Medicamento.cs",
               "ToolTip": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Models\\Medicamento.cs",
               "RelativeToolTip": "RecordatorioMamiWendy\\Models\\Medicamento.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAgwBMAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T14:05:03.064Z"
+              "WhenOpened": "2026-12-22T15:41:36.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ObtenerMedicamentoDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Dtos\\Medicamento\\ObtenerMedicamentoDtos.cs",
+              "RelativeDocumentMoniker": "RecordatorioMamiWendy\\Dtos\\Medicamento\\ObtenerMedicamentoDtos.cs",
+              "ToolTip": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Dtos\\Medicamento\\ObtenerMedicamentoDtos.cs",
+              "RelativeToolTip": "RecordatorioMamiWendy\\Dtos\\Medicamento\\ObtenerMedicamentoDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T15:33:04.559Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "medicamentoService.cs",
+              "DocumentMoniker": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Services\\medicamentoService.cs",
+              "RelativeDocumentMoniker": "RecordatorioMamiWendy\\Services\\medicamentoService.cs",
+              "ToolTip": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Services\\medicamentoService.cs",
+              "RelativeToolTip": "RecordatorioMamiWendy\\Services\\medicamentoService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwD4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T21:45:25.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MedicamentoController.cs",
+              "DocumentMoniker": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Controllers\\MedicamentoController.cs",
+              "RelativeDocumentMoniker": "RecordatorioMamiWendy\\Controllers\\MedicamentoController.cs",
+              "ToolTip": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Controllers\\MedicamentoController.cs",
+              "RelativeToolTip": "RecordatorioMamiWendy\\Controllers\\MedicamentoController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCgAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T21:24:06.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "RegistrarMedicamentoDtos.cs",
               "DocumentMoniker": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Dtos\\Medicamento\\RegistrarMedicamentoDtos.cs",
               "RelativeDocumentMoniker": "RecordatorioMamiWendy\\Dtos\\Medicamento\\RegistrarMedicamentoDtos.cs",
               "ToolTip": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Dtos\\Medicamento\\RegistrarMedicamentoDtos.cs",
               "RelativeToolTip": "RecordatorioMamiWendy\\Dtos\\Medicamento\\RegistrarMedicamentoDtos.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T14:05:03.066Z"
+              "WhenOpened": "2026-12-16T14:05:03.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IMedicamentoService.cs",
+              "DocumentMoniker": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Interface\\IMedicamentoService.cs",
+              "RelativeDocumentMoniker": "RecordatorioMamiWendy\\Interface\\IMedicamentoService.cs",
+              "ToolTip": "C:\\Users\\Lfeliz\\Documents\\Recursos FR\\Code\\Repositorios\\RecordatorioMedico\\RecordatorioMamiWendy\\RecordatorioMamiWendy\\Interface\\IMedicamentoService.cs",
+              "RelativeToolTip": "RecordatorioMamiWendy\\Interface\\IMedicamentoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T21:47:43.289Z",
+              "EditorCaption": ""
             }
           ]
         }

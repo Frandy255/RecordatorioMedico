@@ -8,13 +8,13 @@ namespace RecordatorioMamiWendy.Models
         public int IdMedicamento { get; set; }
         public string NombreMedicamento { get; set; }
         public string UsoMedicamento { get; set; }
-        public bool Estado { get; set; }
+        public bool EstadoMedicamento { get; set; }
 
-        public Medicamento(string NombreMedicamento, string UsoMedicamento, bool Estado)
+        public Medicamento(string NombreMedicamento, string UsoMedicamento, bool EstadoMedicamento)
         {
             this.NombreMedicamento = NombreMedicamento;
             this.UsoMedicamento = UsoMedicamento;
-            this.Estado = Estado;
+            this.EstadoMedicamento = EstadoMedicamento;
         }
 
         public Medicamento() { }

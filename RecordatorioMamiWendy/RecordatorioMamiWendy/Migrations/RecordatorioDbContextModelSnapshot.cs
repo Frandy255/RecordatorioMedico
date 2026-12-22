@@ -83,7 +83,7 @@ namespace RecordatorioMamiWendy.Migrations
                         .ValueGeneratedOnAdd()
                         .HasColumnType("INTEGER");
 
-                    b.Property<bool>("Estado")
+                    b.Property<bool>("EstadoMedicamento")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("INTEGER")
                         .HasDefaultValue(true);
