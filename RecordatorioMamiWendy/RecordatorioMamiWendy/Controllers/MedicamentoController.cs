@@ -24,17 +24,39 @@ namespace RecordatorioMamiWendy.Controllers
             {
                 NombreMedicamento = RegMedDtos.NombreMedicamento,
                 UsoMedicamento = RegMedDtos.UsoMedicamento,
-                Estado = RegMedDtos.Estado
+                EstadoMedicamento = RegMedDtos.EstadoMedicamento
             };
 
             var resultado = await IMedicamento.RegistrarMedicamento(medicamentoModel);
 
             if (!resultado)
             {
-               return BadRequest("Error, no se ha podido registrar el medicamento");
+                return BadRequest("Error, no se ha podido registrar el medicamento");
+            }
+            return Ok("Se ha registrado correctamente el medicamento");
+        }
+
+
+        [HttpGet("{id}")]
+        public async Task<IActionResult> ObtenerMedicamentoUnico(int id)
+        {
+            var mediUnic = await IMedicamento.ObtenerMedicamentoUnicoServ(id);
+
+            if (mediUnic == null)
+            {
+                return NotFound("El Id no ha sido encontrado");
             }
 
-            return Ok("Se ha registrado correctamente el medicamento");
+            var mediDtos = new ObtenerMedicamentoDtos
+            {
+                NombreMedicamento = mediUnic.NombreMedicamento,
+                EstadoMedicamento = mediUnic.EstadoMedicamento,
+                UsoMedicamento = mediUnic.UsoMedicamento
+            };
+
+
+            return Ok(mediDtos);
+
         }
     }
 }

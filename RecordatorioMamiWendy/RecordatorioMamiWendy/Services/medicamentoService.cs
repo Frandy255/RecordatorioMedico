@@ -49,5 +49,20 @@ namespace RecordatorioMamiWendy.Services
                 throw new Exception(ex.ToString());
             }
         }
+
+        public async Task<Medicamento?> ObtenerMedicamentoUnicoServ(int id)
+        {
+            try
+            {
+                var mediUnico = await dbContext.Medicamentos.FindAsync(id);
+
+                return mediUnico;
+            }
+            catch (Exception ex)
+            {
+                throw;
+            }
+
+        }
     }
 }
