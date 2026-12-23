@@ -58,5 +58,11 @@ namespace RecordatorioMamiWendy.Controllers
             return Ok(mediDtos);
 
         }
+
+        //[HttpPut("{id}")]
+        //public async Task<IActionResult> ActualizarMedicamento(ActualizarMedicamentoDtos amd)
+        //{
+           
+        //}
     }
 }
