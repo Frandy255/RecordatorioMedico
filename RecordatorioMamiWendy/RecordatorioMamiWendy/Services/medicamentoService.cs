@@ -40,7 +40,7 @@ namespace RecordatorioMamiWendy.Services
             try
             {
                 var medicamento = await dbContext.Medicamentos.ToListAsync();
-                 
+
                 return medicamento;
 
             }
@@ -76,18 +76,22 @@ namespace RecordatorioMamiWendy.Services
                     mediAct.NombreMedicamento = amd.NombreMedicamento.ToString();
                     mediAct.EstadoMedicamento = amd.EstadoMedicamento;
                     mediAct.UsoMedicamento = amd.UsoMedicamento.ToString();
+                         return mediAct;
+
                 }
                 else
                 {
-                    return NotFoundResult("No se ha encontrado el id");
+                         return mediAct;
+                    //return NotFoundResult("No se ha encontrado el id");
                 }
 
 
             }
-            catch ()
+            catch (Exception ex)
             {
-
+                        throw;
             }
         }
+
     }
 }
