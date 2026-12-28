@@ -96,5 +96,22 @@ namespace RecordatorioMamiWendy.Services
             
         } 
 
+        public async Task<bool> EliminarMedicamento(int id)
+        {
+            var medic = await dbContext.Medicamentos.FindAsync(id);
+            dbContext.Medicamentos.Remove(medic);
+            dbContext.SaveChanges();
+            var med = dbContext.Medicamentos.FindAsync(id);
+
+            if (med != null)
+            {
+                return false;
+            }
+            else
+            {
+                return true;
+            }
+        }
+
     }
 }

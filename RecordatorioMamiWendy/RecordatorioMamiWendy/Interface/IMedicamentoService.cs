@@ -11,7 +11,7 @@ namespace RecordatorioMamiWendy.Interface
         Task<ActualizarMedicamentoDtos> ActualizarMedicamento(int id, ActualizarMedicamentoDtos medicamento);
         //Task<Medicamento?> ObtenerMedicamentoUnico(int id);
         //Task<bool> ActualizarMedicamento(int id, Medicamento medicamento);
-        //Task<bool> EliminarMedicamento(int id);
+        Task<bool> EliminarMedicamento(int id);
         //Task<Medicamento> ObtenerMedicamentoNombre(string nombre);
         //Task<List<Medicamento>> ObtenerMedicamentoValidos();
         //Task<bool> DesactivarMedicamento(int id);

@@ -82,5 +82,20 @@ namespace RecordatorioMamiWendy.Controllers
                 return Ok(actMed);
             }
         }
+
+        [HttpDelete("{id}")]
+        public async Task<IActionResult> EliminarMedicamento(int id)
+        {
+            bool result = await IMedicamento.EliminarMedicamento(id);
+
+            if (result == true)
+            {
+                return Ok($"El Id {id} ha sido eliminado correctamente");
+            }
+            else
+            {
+                return BadRequest($"No se ha eliminado el id {id}");
+            }
+        }
     }
 }
