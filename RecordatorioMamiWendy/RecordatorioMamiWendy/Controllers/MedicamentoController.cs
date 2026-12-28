@@ -1,4 +1,5 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 using RecordatorioMamiWendy.Dtos.Medicamento;
 using RecordatorioMamiWendy.Interface;
 using RecordatorioMamiWendy.Models;
@@ -59,10 +60,27 @@ namespace RecordatorioMamiWendy.Controllers
 
         }
 
-        //[HttpPut("{id}")]
-        //public async Task<IActionResult> ActualizarMedicamento(ActualizarMedicamentoDtos amd)
-        //{
-           
-        //}
+        [HttpGet]
+        public IActionResult Get()
+        {
+            var medicam = IMedicamento.ObtenerMedicamentoTodos();
+
+            return Ok(medicam);
+        }
+
+        [HttpPut("{id}")]
+        public async Task<IActionResult> ActualizarMedicamento(int id, [FromBody] ActualizarMedicamentoDtos amd)
+        {
+            var actMed = await IMedicamento.ActualizarMedicamento(id, amd);
+
+            if (actMed == null)
+            {
+                return BadRequest("Id no encontrado o incapaz de actualizarse");
+            }
+            else
+            {
+                return Ok(actMed);
+            }
+        }
     }
 }

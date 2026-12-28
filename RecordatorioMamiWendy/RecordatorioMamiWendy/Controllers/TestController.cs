@@ -16,19 +16,19 @@ namespace RecordatorioMamiWendy.Controllers
         //}
 
 
-        private readonly RecordatorioDbContext dbContext;
-        public TestController(RecordatorioDbContext _dbContext)
-        {
-            this.dbContext = _dbContext;
-        }
+        //private readonly RecordatorioDbContext dbContext;
+        //public TestController(RecordatorioDbContext _dbContext)
+        //{
+        //    this.dbContext = _dbContext;
+        //}
 
-        [HttpGet]
-        public IActionResult Get()
-        {
-            var medicam = dbContext.Medicamentos.ToList();
+        //[HttpGet]
+        //public IActionResult Get()
+        //{
+        //    var medicam = dbContext.Medicamentos.ToList();
 
-            return Ok(medicam);
-        }
+        //    return Ok(medicam);
+        //}
 
     }
 }

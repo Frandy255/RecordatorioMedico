@@ -40,7 +40,7 @@ namespace RecordatorioMamiWendy.Services
             try
             {
                 var medicamento = await dbContext.Medicamentos.ToListAsync();
-                 
+
                 return medicamento;
 
             }
@@ -65,29 +65,36 @@ namespace RecordatorioMamiWendy.Services
 
         }
 
-        public async Task<Medicamento> ActualizarMedicamento(int id, ActualizarMedicamentoDtos amd)
+     
+
+        public async Task<ActualizarMedicamentoDtos> ActualizarMedicamento(int id, ActualizarMedicamentoDtos amd)
         {
+            var medicam = await dbContext.Medicamentos.FindAsync(id);
+
             try
             {
-                var mediAct = await dbContext.Medicamentos.FindAsync(id);
-
-                if (mediAct != null)
+                if (medicam == null)
                 {
-                    mediAct.NombreMedicamento = amd.NombreMedicamento.ToString();
-                    mediAct.EstadoMedicamento = amd.EstadoMedicamento;
-                    mediAct.UsoMedicamento = amd.UsoMedicamento.ToString();
+                    return null;
                 }
                 else
                 {
-                    return NotFoundResult("No se ha encontrado el id");
+                    medicam.NombreMedicamento = amd.NombreMedicamento;
+                    medicam.UsoMedicamento = amd.UsoMedicamento;
+                    medicam.EstadoMedicamento = amd.EstadoMedicamento;
+
+                    await dbContext.SaveChangesAsync();
                 }
 
-
+                return amd;
             }
-            catch ()
+
+            catch (Exception ex)
             {
-
+                throw;
             }
-        }
+            
+        } 
+
     }
 }
