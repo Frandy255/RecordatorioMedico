@@ -65,33 +65,36 @@ namespace RecordatorioMamiWendy.Services
 
         }
 
-        public async Task<Medicamento> ActualizarMedicamento(int id, ActualizarMedicamentoDtos amd)
+     
+
+        public async Task<ActualizarMedicamentoDtos> ActualizarMedicamento(int id, ActualizarMedicamentoDtos amd)
         {
+            var medicam = await dbContext.Medicamentos.FindAsync(id);
+
             try
             {
-                var mediAct = await dbContext.Medicamentos.FindAsync(id);
-
-                if (mediAct != null)
+                if (medicam == null)
                 {
-                    mediAct.NombreMedicamento = amd.NombreMedicamento.ToString();
-                    mediAct.EstadoMedicamento = amd.EstadoMedicamento;
-                    mediAct.UsoMedicamento = amd.UsoMedicamento.ToString();
-                         return mediAct;
-
+                    return null;
                 }
                 else
                 {
-                         return mediAct;
-                    //return NotFoundResult("No se ha encontrado el id");
+                    medicam.NombreMedicamento = amd.NombreMedicamento;
+                    medicam.UsoMedicamento = amd.UsoMedicamento;
+                    medicam.EstadoMedicamento = amd.EstadoMedicamento;
+
+                    await dbContext.SaveChangesAsync();
                 }
 
-
+                return amd;
             }
+
             catch (Exception ex)
             {
-                        throw;
+                throw;
             }
-        }
+            
+        } 
 
     }
 }
